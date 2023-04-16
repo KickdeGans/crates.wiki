@@ -37,3 +37,6 @@ make install
 ```shell
 crates install <package>
 ```
+
+# Submitting packages:
+## Send an email to me at [kickdegans@gmail.com](mailto:kickdegans@gmail.com) containing the crate file
