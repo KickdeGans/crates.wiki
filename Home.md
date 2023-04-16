@@ -8,4 +8,4 @@ install="code to install"
 deps=("dependecy")
 ```
 
-## The packages are currently hosted at: https://www.kickdegans.nl/crates/<package>.crate
+#### The packages are currently hosted at: https://www.kickdegans.nl/crates/<package>.crate
