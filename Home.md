@@ -11,7 +11,29 @@ deps=("dependecy")
 #### The packages are currently hosted at: https://www.kickdegans.nl/crates/package.crate
 
 # Installation:
-## Usage:
+### Requirements:
+#### make
+#### gcc
+#### A computer running GNU/Linux
+
+### Install:
+
+#### Clone the repository:
+```shell
+git clone https://github.com/KickdeGans/crates.git
+```
+
+#### Compile the source code:
+```shell
+make
+```
+#### Install:
+```shell
+make install
+```
+
+# Usage:
+## Installing a package:
 ```shell
 crates install <package>
 ```
