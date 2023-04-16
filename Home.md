@@ -9,3 +9,9 @@ deps=("dependecy")
 ```
 
 #### The packages are currently hosted at: https://www.kickdegans.nl/crates/package.crate
+
+# Installation:
+## Usage:
+```shell
+crates install <package>
+```
