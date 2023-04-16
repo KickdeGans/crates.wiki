@@ -39,4 +39,5 @@ crates install <package>
 ```
 
 # Submitting packages:
-## Send an email to me at [kickdegans@gmail.com](mailto:kickdegans@gmail.com) containing the crate file
+## Send an email to me at [kickdegans@gmail.com](mailto:kickdegans@gmail.com) containing the crate file.
+### It might take a few days for the package to be submitted and uploaded to the server.
